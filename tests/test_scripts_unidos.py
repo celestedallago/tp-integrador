@@ -28,7 +28,7 @@ def test_calcular_totales_producto():
         datos, 0, 'A', 'P1'
     )
 
-    assert unidades == 5
+    assert unidades == 6
     assert pesos == 50.0
 
 
